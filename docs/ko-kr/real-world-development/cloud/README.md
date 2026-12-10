@@ -41,7 +41,7 @@ lastUpdated: 2026-06-30
 
 ## 시작하기
 
-**[연습 0: 사전 준비부터 시작 →][ex0]**
+[**연습 0: 사전 준비부터 시작 →**][ex0]
 
 [ex0]: 0-prerequisites/
 [ex1]: 1-custom-instructions/

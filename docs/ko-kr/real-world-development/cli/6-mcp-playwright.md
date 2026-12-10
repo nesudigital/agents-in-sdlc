@@ -26,8 +26,8 @@ lastUpdated: 2026-09-18
 
 널리 사용되는 MCP 서버의 예시는 다음과 같습니다.
 
-- **[GitHub MCP Server][github-mcp]**: GitHub 리포지토리, 이슈, 풀 리퀘스트를 관리하는 API에 접근할 수 있습니다.
-- **[Playwright MCP Server][playwright-mcp-server]**: Playwright를 사용한 브라우저 자동화 기능을 제공합니다.
+- [**GitHub MCP Server**][github-mcp]: GitHub 리포지토리, 이슈, 풀 리퀘스트를 관리하는 API에 접근할 수 있습니다.
+- [**Playwright MCP Server**][playwright-mcp-server]: Playwright를 사용한 브라우저 자동화 기능을 제공합니다.
 
 다양한 MCP 서버가 있으며, GitHub는 생태계의 검색 및 기여를 돕기 위해 [MCP 레지스트리][mcp-registry]를 운영합니다.
 
